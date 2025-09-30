@@ -1,0 +1,75 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    height: 70px;
+    background-color: var(--card-background);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-logo {
+    font-family: 'Righteous', sans-serif;
+    font-size: 1.8rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.create-post-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 50px;
+    background-color: var(--primary-accent);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.create-post-btn:hover {
+    background-color: var(--primary-accent-hover);
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-color-light);
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--text-color);
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.user-icon, .logout-icon {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.user-icon:hover {
+    color: var(--primary-accent);
+}
+
+.logout-icon:hover {
+    color: var(--error-color);
+}
+

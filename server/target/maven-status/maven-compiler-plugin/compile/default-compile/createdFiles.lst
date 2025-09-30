@@ -1,0 +1,9 @@
+com\personasphere\server\ServerApplication.class
+com\personasphere\server\repositories\UserRepository.class
+com\personasphere\server\dto\auth\RegisterRequest.class
+com\personasphere\server\config\SecurityConfig.class
+com\personasphere\server\controllers\AuthController.class
+com\personasphere\server\services\JwtService.class
+com\personasphere\server\dto\auth\LoginRequest.class
+com\personasphere\server\services\AuthService.class
+com\personasphere\server\models\User.class

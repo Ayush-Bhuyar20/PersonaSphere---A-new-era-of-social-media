@@ -1,0 +1,14 @@
+# PostgreSQL Database Connection
+spring.datasource.url=postgresql://personasphere_db_user:zmminq22YAQdNQnSKbpR88Txx6eSLyHF@dpg-d3e2pu1r0fns73dlps9g-a/personasphere_db
+spring.datasource.username=personasphere_db_user
+spring.datasource.password=zmminq22YAQdNQnSKbpR88Txx6eSLyHF
+
+# JPA/Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jackson.serialization.fail-on-empty-beans=false
+
+# Google OAuth2 Configuration
+spring.security.oauth2.client.registration.google.client-id=148062159845-soirserq2rsqfc97vbl3rasarvet0ffg.apps.googleusercontent.com
+spring.security.oauth2.client.registration.google.client-secret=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
+spring.security.oauth2.client.registration.google.scope=profile,email

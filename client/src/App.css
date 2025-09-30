@@ -1,0 +1,369 @@
+/* --- 1. Global Styles & Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@700;500&f[]=inter@400;600&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background-color: #111118;
+  --text-color: #EAEAEA;
+  --text-color-light: #A0A0A0;
+  --primary-accent: #3871E0;
+  --primary-accent-hover: #528BFF;
+  --card-background: #1A1A22;
+  --border-color: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-size: 14px;
+}
+
+/* --- 2. Main Container Layout --- */
+.landing-page-container {
+  /* This is the main wrapper now */
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* --- 3. Left Panel (Visuals & Tagline) --- */
+.left-panel {
+  flex: 1.5;
+  text-align: left;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  padding: 4rem;
+  border-radius: 20px;
+  background-image: linear-gradient(rgba(17, 17, 24, 0.85), rgba(17, 17, 24, 0.85)), url('https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyeWk0aXZlbm9ibGY3dGNpcThudXd1Y2tuZGozYTNmNW85cnR5YnAweSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hqUM3se8oiu6gCbm6Q/giphy.gif');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.main-tagline {
+  font-family: 'Righteous', sans-serif;
+  font-size: 5rem;
+  font-weight: 400;
+  margin: 0 0 1rem 0;
+  color: #FFFFFF;
+  line-height: 1.1;
+  z-index: 2;
+}
+
+.sub-tagline {
+  font-size: 1.5rem;
+  color: var(--text-color-light);
+  margin: 0 0 1rem 0;
+  line-height: 1.4;
+  max-width: 400px;
+  z-index: 2;
+}
+
+.typing-text {
+  color: var(--primary-accent);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.5rem;
+  background-color: var(--primary-accent);
+  margin-left: 4px;
+  animation: blink 1s infinite;
+  vertical-align: bottom;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* --- 4. Right Panel (Login Form) --- */
+.right-panel {
+  flex: 1;
+  max-width: 380px;
+}
+
+.login-form-card, .signup-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.form-title {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 1.5rem 0;
+  color: #fff;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.login-form input {
+  padding: 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: #252530;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+.login-form input::placeholder {
+  color: var(--text-color-light);
+}
+
+.login-form button {
+  padding: 0.9rem;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--primary-accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.2s ease;
+}
+
+.login-form button:hover {
+  background-color: var(--primary-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 119, 255, 0.2);
+}
+.error-message {
+  color: var(--error-color);
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--text-color-light);
+  margin: 1.5rem 0;
+  font-weight: 600;
+}
+
+.separator::before, .separator::after {
+  content: ''; flex: 1; border-bottom: 1px solid var(--border-color);
+}
+.separator:not(:empty)::before { margin-right: .5em; }
+.separator:not(:empty)::after { margin-left: .5em; }
+
+.forgot-password {
+  color: var(--primary-accent-hover);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.signup-card {
+  margin-top: 1rem;
+  padding: 1.5rem;
+}
+
+.signup-card p {
+  margin: 0;
+}
+
+.signup-card a {
+  color: var(--primary-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* --- Get Started Button (Scroll Link) --- */
+.google-signin-link {
+  display: block; /* Allows margin to work */
+  text-decoration: none; /* Removes the underline */
+  margin-bottom: 1.5rem; /* Adds the space you requested */
+}
+
+.google-signin-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: transparent;
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.google-signin-btn:hover {
+  background-color: #252530;
+}
+
+.google-icon {
+  font-size: 1.5rem;
+}
+
+
+
+/* --- 5. Footer --- */
+.footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 5rem;
+}
+
+.footer a {
+  color: var(--text-color-light);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover {
+  color: var(--text-color);
+}
+
+/* --- 6. About Section --- */
+.about-section {
+  padding: 6rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+.section-title {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.section-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-color-light);
+  max-width: 700px;
+  margin: 0 auto 4rem auto;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.feature-card {
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: left;
+  /* START: Updated Animation Styles */
+  opacity: 0;
+  transform: translateY(50px) scale(0.95);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  /* END: Updated Animation Styles */
+}
+
+/* The magic class for the scroll animation */
+.feature-card.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.feature-card .icon {
+  font-size: 2.5rem;
+  color: var(--primary-accent);
+  margin-bottom: 1rem;
+}
+.feature-card h3 {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+.feature-card p {
+  color: var(--text-color-light);
+  line-height: 1.6;
+}
+
+/* --- Tech Stack Section --- */
+.tech-stack-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.tech-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 3rem;
+  color: var(--text-color-light);
+  transition: all 0.3s ease;
+}
+.tech-icon:hover {
+  color: var(--primary-accent-hover);
+  transform: scale(1.1);
+}
+.tech-icon span {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* --- 7. Responsive Design --- */
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+  }
+  .left-panel {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .main-tagline {
+    font-size: 3rem;
+  }
+}
+
